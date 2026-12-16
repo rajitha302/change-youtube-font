@@ -1,0 +1,44 @@
+# Change youtube font
+
+A Chrome extension that brings back the original Roboto font for YouTube titles.
+
+In late 2026 YouTube switched video titles, channel names and headings to a
+condensed font called **YouTube Marquee**. This extension removes it, so
+everything falls back to Roboto, the font YouTube used before.
+
+## How it works
+
+YouTube loads Marquee from a single Google Fonts stylesheet, and every style
+rule that uses it lists Roboto as the fallback. The content script
+([`src/content.js`](src/content.js)) removes Marquee from that stylesheet
+request as the page loads, so the browser never downloads it and uses Roboto
+instead. [`src/content.css`](src/content.css) is a backup that forces Roboto on
+the main title elements.
+
+- No permissions requested
+- No data collected (see [PRIVACY.md](PRIVACY.md))
+- Runs only on `youtube.com` and `youtube-nocookie.com`
+
+## Install (developer mode)
+
+1. Clone this repository.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the `src` folder.
+4. Refresh any open YouTube tabs.
+
+## Development
+
+Requires Node.js 18+ (for tests) and Python 3 (for icons).
+
+```bash
+npm test          # run the unit tests
+npm run icons     # regenerate src/icons/*.png
+npm run package   # test, then build dist/change-youtube-font-<version>.zip
+```
+
+The zip from `npm run package` is ready to upload to the Chrome Web Store.
+Bump `version` in `src/manifest.json` (and `package.json`) before each release.
+
+## License
+
+[MIT](LICENSE)

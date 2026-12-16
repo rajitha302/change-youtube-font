@@ -1,0 +1,12 @@
+{
+  "name": "change-youtube-font",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Chrome extension that brings back Roboto for YouTube titles.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "icons": "python3 scripts/make-icons.py",
+    "package": "bash scripts/package.sh"
+  },
+  "license": "MIT"
+}
