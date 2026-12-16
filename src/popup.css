@@ -21,7 +21,7 @@ input[role="switch"]:focus-visible { outline: 2px solid var(--accent); outline-o
 @media (prefers-reduced-motion: reduce) { input[role="switch"], input[role="switch"]::after { transition: none; } }
 
 footer { margin-top: 16px; padding-top: 12px; border-top: 1px solid color-mix(in srgb, var(--fg) 12%, transparent); text-align: center; }
-footer p { margin: 0 0 6px; font-size: 12px; color: var(--muted); }
+footer p { margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .stars { display: inline-flex; gap: 2px; font-size: 22px; line-height: 1; text-decoration: none; color: var(--track); border-radius: 6px; padding: 2px 4px; }
 .stars span[aria-hidden] { transition: color .1s, transform .1s; }
 /* Fill stars up to the hovered one. */
@@ -32,3 +32,4 @@ footer p { margin: 0 0 6px; font-size: 12px; color: var(--muted); }
 .stars:focus-visible span[aria-hidden] { color: #ffb400; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { .stars span[aria-hidden] { transition: none; } }
+footer .rate-cta { margin: 0 0 4px; font-size: 13px; font-weight: 500; color: var(--accent); }

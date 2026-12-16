@@ -3,7 +3,7 @@ const status = document.getElementById("status");
 
 function render(enabled) {
   toggle.checked = enabled;
-  status.textContent = enabled ? "On: titles use Roboto" : "Off: YouTube's new font is back";
+  status.textContent = enabled ? "On: titles use the original font" : "Off: YouTube's new font is back";
 }
 
 chrome.storage.sync.get({ enabled: true }).then(({ enabled }) => render(enabled));
