@@ -1,5 +1,7 @@
 # Change youtube font
 
+[![Latest release](https://img.shields.io/github/v/release/rajitha302/change-youtube-font)](https://github.com/rajitha302/change-youtube-font/releases/latest)
+
 A Chrome extension that brings back the original Roboto font for YouTube titles.
 
 In late 2026 YouTube switched video titles, channel names and headings to a
