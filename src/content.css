@@ -1,13 +1,16 @@
 /* Backup for the main fix in content.js: if YouTube ever loads "YouTube Marquee"
-   another way, these common title elements are still forced to Roboto. */
-ytd-watch-metadata h1,
-ytd-watch-metadata h1 yt-formatted-string,
-#video-title,
-.yt-lockup-metadata-view-model__title,
-.ytPlayerOverlayVideoDetailsRendererTitle,
-.ytVideoTitleHeaderViewModelTitle,
-.ytShelfHeaderLayoutTitleTypography,
-.ytp-title-link {
+   another way, these common title elements are still forced to Roboto.
+   Only applies while the extension is switched on. */
+html[data-change-youtube-font] :is(
+  ytd-watch-metadata h1,
+  ytd-watch-metadata h1 yt-formatted-string,
+  #video-title,
+  .yt-lockup-metadata-view-model__title,
+  .ytPlayerOverlayVideoDetailsRendererTitle,
+  .ytVideoTitleHeaderViewModelTitle,
+  .ytShelfHeaderLayoutTitleTypography,
+  .ytp-title-link
+) {
   font-family: "Roboto", "Arial", sans-serif !important;
   font-variation-settings: normal !important;
 }

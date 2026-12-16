@@ -15,7 +15,8 @@ request as the page loads, so the browser never downloads it and uses Roboto
 instead. [`src/content.css`](src/content.css) is a backup that forces Roboto on
 the main title elements.
 
-- No permissions requested
+- Switch it on or off from the toolbar icon; the page updates without a reload
+- Only permission is `storage`, to remember the on/off setting
 - No data collected (see [PRIVACY.md](PRIVACY.md))
 - Runs only on `youtube.com` and `youtube-nocookie.com`
 
@@ -23,16 +24,16 @@ the main title elements.
 
 1. Clone this repository.
 2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and choose the `src` folder.
+3. Click **Load unpacked** and choose the `src` folder (not the repository root).
 4. Refresh any open YouTube tabs.
 
 ## Development
 
-Requires Node.js 18+ (for tests) and Python 3 (for icons).
+Requires Node.js 18+ (for tests) and Google Chrome on macOS (for icons).
 
 ```bash
 npm test          # run the unit tests
-npm run icons     # regenerate src/icons/*.png
+npm run icons     # regenerate icons and promo tile from scripts/icon.html (needs Chrome)
 npm run package   # test, then build dist/change-youtube-font-<version>.zip
 ```
 

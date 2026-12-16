@@ -24,8 +24,10 @@ How it works
 • This extension removes the new font from that request as the page loads, so YouTube shows Roboto instead.
 • Nothing else on the page changes.
 
+Turn it off any time from the toolbar icon. The page switches back instantly, no reload needed.
+
 Privacy
-• No permissions requested
+• Only permission is storage, to remember the on/off setting
 • No data collected, stored or sent
 • Runs only on youtube.com and youtube-nocookie.com
 
@@ -42,7 +44,8 @@ Open source: https://github.com/rajitha302/change-youtube-font
 Changes the font of titles on YouTube back to Roboto by removing YouTube's "YouTube Marquee" web font from the page's font request.
 
 **Permission justification:**
-None requested. The content script runs on youtube.com and youtube-nocookie.com only, which is required to change the font on those pages.
+- storage: remembers whether the user switched the extension on or off in its popup. Nothing else is stored.
+- Host access (youtube.com, youtube-nocookie.com): the content script runs only on these pages, which is required to change the font on them.
 
 **Remote code:** No, I am not using remote code.
 

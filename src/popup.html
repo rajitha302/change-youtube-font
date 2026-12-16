@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Change youtube font</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon-48.png" alt="" width="32" height="32">
+    <h1>Change youtube font</h1>
+  </header>
+  <label class="row" for="enabled">
+    <span>
+      <span class="label">Use Roboto for titles</span>
+      <span class="hint" id="status" aria-live="polite">&nbsp;</span>
+    </span>
+    <input type="checkbox" id="enabled" role="switch" checked aria-describedby="status">
+  </label>
+  <script src="popup.js"></script>
+</body>
+</html>

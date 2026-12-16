@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; --accent: #ff0033; --fg: #0f0f0f; --muted: #606060; --bg: #fff; --track: #ccc; }
+@media (prefers-color-scheme: dark) { :root { --fg: #f1f1f1; --muted: #aaa; --bg: #212121; --track: #555; } }
+* { box-sizing: border-box; }
+body { margin: 0; width: 280px; padding: 16px; font: 14px/1.4 Roboto, system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+h1 { font-size: 16px; font-weight: 500; margin: 0; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; }
+.label { display: block; font-weight: 500; }
+.hint { display: block; font-size: 12px; color: var(--muted); }
+input[role="switch"] {
+  appearance: none; flex: none; width: 40px; height: 22px; margin: 0; border-radius: 11px;
+  background: var(--track); position: relative; cursor: pointer; transition: background .15s;
+}
+input[role="switch"]::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px;
+  border-radius: 50%; background: #fff; transition: transform .15s;
+}
+input[role="switch"]:checked { background: var(--accent); }
+input[role="switch"]:checked::after { transform: translateX(18px); }
+input[role="switch"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { input[role="switch"], input[role="switch"]::after { transition: none; } }
