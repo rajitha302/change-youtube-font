@@ -6,6 +6,8 @@ In late 2026 YouTube switched video titles, channel names and headings to a
 condensed font called **YouTube Marquee**. This extension removes it, so
 everything falls back to Roboto, the font YouTube used before.
 
+![Before and after: the same YouTube titles in the condensed YouTube Marquee font on the left and in Roboto on the right](store/screenshot-1280x800.png)
+
 ## The popup
 
 Click the toolbar icon to switch it on or off. Open YouTube tabs update
