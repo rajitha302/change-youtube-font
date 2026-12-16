@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=YouTube+Marquee:opsz,wdth,wght@9..72,25..125,300..800&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1280px; height: 800px; background: #f1f1f1; font-family: Roboto, sans-serif; color: #0f0f0f; display: flex; flex-direction: column; }
+  header { padding: 44px 64px 0; }
+  header h1 { font: 700 40px Roboto; }
+  header p { font: 400 20px Roboto; color: #606060; margin-top: 8px; }
+  .cols { display: flex; gap: 32px; padding: 36px 64px; flex: 1; }
+  .col { flex: 1; background: #fff; border-radius: 16px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .tag { display: inline-block; font: 500 14px Roboto; letter-spacing: .06em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 22px; }
+  .before .tag { background: #fde7e9; color: #c00; }
+  .after .tag { background: #e6f4ea; color: #137333; }
+  .card { display: flex; gap: 14px; margin-bottom: 22px; }
+  .thumb { width: 168px; height: 94px; border-radius: 10px; flex: none; }
+  .t { font-size: 18px; line-height: 1.3; }
+  .meta { font: 400 14px Roboto; color: #606060; margin-top: 6px; }
+  .before .t { font-family: "YouTube Marquee", Roboto; font-weight: 600; font-variation-settings: "wdth" 25; }
+  .after .t { font-family: Roboto; font-weight: 500; }
+  .big { font-size: 26px !important; margin-bottom: 26px; line-height: 1.25; }
+</style></head><body>
+<header><h1>Change youtube font</h1><p>Brings back Roboto for YouTube titles, channel names and headings.</p></header>
+<div class="cols">
+  <div class="col before"><span class="tag">Before · YouTube Marquee</span>
+    <div class="t big">Building a tiny cabin in the forest from scratch</div>
+    <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#7b9acc,#2c3e66)"></div><div><div class="t">10 kitchen tricks professional chefs actually use</div><div class="meta">Home Cooking · 1.2M views</div></div></div>
+    <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#f6b26b,#b45f06)"></div><div><div class="t">I tried every budget mechanical keyboard</div><div class="meta">Desk Lab · 840K views</div></div></div>
+    <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#93c47d,#38761d)"></div><div><div class="t">A full day hiking the highest trail in the country</div><div class="meta">Trail Notes · 2.4M views</div></div></div>
+    <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#c27ba0,#741b47)"></div><div><div class="t">Why every phone camera looks the same now</div><div class="meta">Tech Explained · 610K views</div></div></div>
+  </div>
+  <div class="col after"><span class="tag">After · Roboto</span>
+    <div class="t big">Building a tiny cabin in the forest from scratch</div>
+    <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#7b9acc,#2c3e66)"></div><div><div class="t">10 kitchen tricks professional chefs actually use</div><div class="meta">Home Cooking · 1.2M views</div></div></div>
+    <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#f6b26b,#b45f06)"></div><div><div class="t">I tried every budget mechanical keyboard</div><div class="meta">Desk Lab · 840K views</div></div></div>
+    <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#93c47d,#38761d)"></div><div><div class="t">A full day hiking the highest trail in the country</div><div class="meta">Trail Notes · 2.4M views</div></div></div>
+    <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#c27ba0,#741b47)"></div><div><div class="t">Why every phone camera looks the same now</div><div class="meta">Tech Explained · 610K views</div></div></div>
+  </div>
+</div>
+</body></html>
